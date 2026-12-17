@@ -26,8 +26,8 @@ restaurant-sales-analysis-excel-powerbi/
 │   └── restaurant_sales_data_cleaned.xlsx     # Cleaned data (17,104 orders)
 ├── dashboard/
 │   └── Restaurant_Sales_Dashboard.pbix        # Power BI dashboard
-├── images/
-│   └── dashboard_preview.png                  # Dashboard screenshot (add yours)
+├── Images/
+│   └── dashboard_preview.png                  # Dashboard screenshot
 └── README.md
 ```
 
@@ -95,7 +95,7 @@ The Power BI report is a single 1920x1080 page.
 
 **Slicers:** Order Date, Category, Items
 
-![Dashboard preview](images/dashboard_preview.png)
+![Dashboard preview](Images/dashboard_preview.png)
 
 ---
 
